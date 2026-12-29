@@ -1,4 +1,4 @@
-# EasyDeploy — Automated Application Deployment and Monitoring
+# EasyDeploy  Automated Application Deployment and Monitoring
 
 EasyDeploy is a learning-focused DevOps/DevSecOps project that builds, scans, publishes, deploys, and monitors a containerized Flask application on AWS. Terraform manages cloud infrastructure, Jenkins orchestrates CI/CD, Trivy enforces a container vulnerability gate, Amazon ECR stores versioned images, and Ansible deploys approved images to EC2 with a health check and rollback path.
 
